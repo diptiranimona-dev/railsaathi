@@ -24,6 +24,9 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
 
+    env:
+      VITE_API_URL: https://railsaathi-api.vercel.app
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
